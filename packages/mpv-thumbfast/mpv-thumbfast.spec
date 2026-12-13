@@ -5,7 +5,7 @@
 %define debug_package %{nil}
 
 # renovate: datasource=git-refs packageName=https://github.com/po5/thumbfast depName=thumbfast ref=master
-%define digest 3b02f84d6f1fd2fd94110357e06b989883420a8c
+%define digest 330d25ff55c749046051370a2afe5cd045e8f9fe
 
 Name:           mpv-thumbfast
 Version:        0
